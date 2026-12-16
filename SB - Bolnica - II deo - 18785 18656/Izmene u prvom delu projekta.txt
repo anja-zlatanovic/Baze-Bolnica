@@ -1,0 +1,275 @@
+				Izmene u prvom delu projekta
+
+
+
+
+
+
+
+-----------------------------NAPOMENE VEZANE ZA DRUGU FAZU PROJEKTA--------------------------
+
+- Obrisali smo obj i debug folder u okviru projekta kako bismo smanjili velicinu na ispod 2MB.
+----------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+Konkretne izmene su unete u tabeli StomatoloskeStolice i tehnickoOdrzavanje i tehnickiRadnici
+
+
+⛔
+-----------------------------------------------------------------------------------------
+Uklonili smo tehnicko odrzavanja kao i tehnicki radnici zato sto su oni predstavljai isto, odnosno tehnickoosblje, ostala je tabela tehnickoosoblje
+---------------------------KREIRANJE TABELE TEHNICKO ODRZAVANJE---------------------------
+CREATE TABLE TehnickoOdrzavanje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES TehnickoOsoblje(JMBG)
+);
+
+---------------------------KREIRANJE TABELE TEHNICKI RADNICI---------------------------
+CREATE TABLE TehnickiRadnici (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES TehnickoOsoblje(JMBG)
+);
+-----------------------------------------------------------------------------------------
+
+
+✅
+CREATE TABLE TehnickoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES NemedicinskoOsoblje(JMBG),
+    Struka VARCHAR(50)
+);
+
+
+
+
+⛔
+-------------------------------------------------------------------------------------------
+Stomatoloske stolice su izmenjene iz razloga jer smo uklonili tehnickoodrzavanje i tehnicki radnici, vec ima samo tehnickoosoblje, takodje stomatoloskojstolici smo dodali i jmbgstomatologa
+---------------------------KREIRANJE TABELE STOMATOLOSKE STOLICE---------------------------
+CREATE TABLE StomatoloskaStolica (
+    ID INT PRIMARY KEY,
+    DatumProizvodnje DATE,
+    Proizvodjac VARCHAR(100),
+    JMBG_Odrzavaoca CHAR(13) REFERENCES TehnickoOdrzavanje(JMBG),
+    JMBG_Radnika CHAR(13) REFERENCES TehnickiRadnici(JMBG)
+);
+-------------------------------------------------------------------------------------------
+
+
+✅
+CREATE TABLE StomatoloskaStolica (
+    ID INT PRIMARY KEY,
+    DatumProizvodnje DATE,
+    Proizvodjac VARCHAR(100),
+    JMBG_TehnickogOsoblja CHAR(13) REFERENCES TehnickoOsoblje(JMBG),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG)
+);
+
+
+
+DROP TABLE "BOLNICA" CASCADE CONSTRAINTS;
+DROP TABLE "HIGIJENICAR" CASCADE CONSTRAINTS;
+DROP TABLE "INTERVENCIJA" CASCADE CONSTRAINTS;
+DROP TABLE "LECI" CASCADE CONSTRAINTS;
+DROP TABLE "LEKAROPSTEPRAKSE" CASCADE CONSTRAINTS;
+DROP TABLE "LEKARSPECIJALISTA" CASCADE CONSTRAINTS;
+DROP TABLE "MEDICINSKOOSOBLJE" CASCADE CONSTRAINTS;
+DROP TABLE "NEMEDICINSKOOSOBLJE" CASCADE CONSTRAINTS;
+DROP TABLE "ODELJENJE" CASCADE CONSTRAINTS;
+DROP TABLE "ODRZAVAJU" CASCADE CONSTRAINTS;
+DROP TABLE "OSOBLJE" CASCADE CONSTRAINTS;
+DROP TABLE "PACIJENTAMBULANTA" CASCADE CONSTRAINTS;
+DROP TABLE "PACIJENTI" CASCADE CONSTRAINTS;
+DROP TABLE "PACIJENTSTACIONAR" CASCADE CONSTRAINTS;
+DROP TABLE "STOMATOLOG" CASCADE CONSTRAINTS;
+DROP TABLE "STOMATOLOSKASTOLICA" CASCADE CONSTRAINTS;
+DROP TABLE "TEHNICKIRADNICI" CASCADE CONSTRAINTS;
+DROP TABLE "TEHNICKOODRZAVANJE" CASCADE CONSTRAINTS;
+DROP TABLE "TEHNICKOOSOBLJE" CASCADE CONSTRAINTS;
+DROP TABLE "SMENA" CASCADE CONSTRAINTS;
+
+---------------------------KREIRANJE TABELE BOLNICA---------------------------
+
+CREATE TABLE Bolnica (
+    Naziv VARCHAR2(100) UNIQUE
+);
+
+---------------------------KREIRANJE TABELE OSOBLJE---------------------------
+CREATE TABLE Osoblje (
+    JMBG CHAR(13) PRIMARY KEY,
+    Ime VARCHAR(50),
+    Prezime VARCHAR(50),
+    NazivBolnice VARCHAR(100) REFERENCES Bolnica(Naziv)
+);
+
+---------------------------KREIRANJE TABELE MEDICINSKOOSOBLJE---------------------------
+CREATE TABLE MedicinskoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Osoblje(JMBG),
+    GodineRadnogStaza INT
+);
+
+---------------------------KREIRANJE TABELE LEKAR OPSTE PRAKSE---------------------------
+CREATE TABLE LekarOpstePrakse (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES MedicinskoOsoblje(JMBG),
+    BrojOrdinacije INT
+);
+
+---------------------------KREIRANJE TABELE LEKAR SPECIJALISTA---------------------------
+CREATE TABLE LekarSpecijalista (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES MedicinskoOsoblje(JMBG),
+    Specijalnost VARCHAR(100)
+);
+
+---------------------------KREIRANJE TABELE SMENA---------------------------
+CREATE TABLE Smena (
+    ID INT PRIMARY KEY,
+    TipSmene VARCHAR(50)
+);
+
+---------------------------KREIRANJE TABELE STOMATOLOG---------------------------
+CREATE TABLE Stomatolog (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES MedicinskoOsoblje(JMBG),
+    ID_Smene INT REFERENCES Smena(ID)
+);
+
+---------------------------KREIRANJE TABELA NEMEDICINSKO OSOBLJE---------------------------
+CREATE TABLE NemedicinskoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Osoblje(JMBG)
+);
+
+---------------------------KREIRANJE TABELE TEHNICKO OSOBLJE---------------------------
+CREATE TABLE TehnickoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES NemedicinskoOsoblje(JMBG),
+    Struka VARCHAR(50)
+);
+
+---------------------------KREIRANJE TABELE HIGIJENICAR---------------------------
+CREATE TABLE Higijenicar (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES NemedicinskoOsoblje(JMBG),
+    SifraOdeljenja VARCHAR(10)
+);
+
+---------------------------KREIRANJE TABELE ODELJENJE---------------------------
+CREATE TABLE Odeljenje (
+    Sifra INT PRIMARY KEY REFERENCES BOLNICA(ID),
+    Tip VARCHAR(50),
+    DatumIzgradnje DATE,
+    JMBG_Higijenicara CHAR(13) REFERENCES Higijenicar(JMBG),
+    JMBG_LekaraSpecijaliste CHAR(13) REFERENCES LekarSpecijalista(JMBG),
+    Naziv_Bolnice VARCHAR(100) REFERENCES Bolnica(Naziv)
+);
+
+---------------------------KREIRANJE TABELE PACIJENTI---------------------------
+CREATE TABLE Pacijenti (
+    JMBG CHAR(13) PRIMARY KEY,
+    Ime VARCHAR(50),
+    Prezime VARCHAR(50),
+    NazivBolnice VARCHAR(100) REFERENCES Bolnica(Naziv),
+    JMBG_LekaraOpstePrakse CHAR(13) REFERENCES LekarOpstePrakse(JMBG)
+);
+
+---------------------------KREIRANJE TABELE PACIJENT STACIONAR---------------------------
+CREATE TABLE PacijentStacionar (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Pacijenti(JMBG),
+    DatumPrijema DATE,
+    DatumOtpusta DATE,
+    SifraOdeljenja INT REFERENCES Odeljenje(Sifra),
+    JMBG_LekaraSpecijaliste CHAR(13) REFERENCES LekarSpecijalista(JMBG)
+);
+
+---------------------------KREIRANJE TABELE PACIJENT AMBULANTA---------------------------
+CREATE TABLE PacijentAmbulanta (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Pacijenti(JMBG),
+    Adresa VARCHAR(100),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG)
+);
+
+---------------------------KREIRANJE TABELE INTERVENCIJA---------------------------
+CREATE TABLE Intervencija (
+    ID INT PRIMARY KEY,
+    Datum DATE,
+    VrstaIntervencije VARCHAR(100),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG)
+);
+
+
+
+⛔
+-----------------------------------------------------------------------------------------
+Uklonili smo tehnicko odrzavanja kao i tehnicki radnici zato sto su oni predstavljai isto, odnosno tehnickoosblje, ostala je tabela tehnickoosoblje
+---------------------------KREIRANJE TABELE TEHNICKO ODRZAVANJE---------------------------
+CREATE TABLE TehnickoOdrzavanje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES TehnickoOsoblje(JMBG)
+);
+
+---------------------------KREIRANJE TABELE TEHNICKI RADNICI---------------------------
+CREATE TABLE TehnickiRadnici (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES TehnickoOsoblje(JMBG)
+);
+-----------------------------------------------------------------------------------------
+
+
+✅
+CREATE TABLE TehnickoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES NemedicinskoOsoblje(JMBG),
+    Struka VARCHAR(50)
+);
+
+
+
+
+⛔
+-------------------------------------------------------------------------------------------
+Stomatoloske stolice su izmenjene iz razloga jer smo uklonili tehnickoodrzavanje i tehnicki radnici, vec ima samo tehnickoosoblje, takodje stomatoloskojstolici smo dodali i jmbgstomatologa
+---------------------------KREIRANJE TABELE STOMATOLOSKE STOLICE---------------------------
+CREATE TABLE StomatoloskaStolica (
+    ID INT PRIMARY KEY,
+    DatumProizvodnje DATE,
+    Proizvodjac VARCHAR(100),
+    JMBG_Odrzavaoca CHAR(13) REFERENCES TehnickoOdrzavanje(JMBG),
+    JMBG_Radnika CHAR(13) REFERENCES TehnickiRadnici(JMBG)
+);
+-------------------------------------------------------------------------------------------
+
+
+✅
+CREATE TABLE StomatoloskaStolica (
+    ID INT PRIMARY KEY,
+    DatumProizvodnje DATE,
+    Proizvodjac VARCHAR(100),
+    JMBG_TehnickogOsoblja CHAR(13) REFERENCES TehnickoOsoblje(JMBG),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG)
+);
+
+
+---------------------------SEKVENCE---------------------------
+CREATE SEQUENCE "INTERVENCIJA_ID_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 81 CACHE 20 ORDER  NOCYCLE ; 
+
+
+CREATE SEQUENCE "SMENA_ID_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 21 CACHE 20 ORDER  NOCYCLE ; 
+
+CREATE SEQUENCE "STOMATOLOSKE_STOLICE_ID_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 21 CACHE 20 ORDER  NOCYCLE ; 
+
+CREATE SEQUENCE "ODELJENJE_SIFRA_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 21 CACHE 20 ORDER  NOCYCLE ;
+
+--------------------------- --------------------------- 
+
+
+CREATE TABLE Odrzavaju (
+    SifraOdeljenja INT,
+    JMBG_Higijenicara CHAR(13),
+    FOREIGN KEY (SifraOdeljenja) REFERENCES Odeljenje(Sifra),
+    FOREIGN KEY (JMBG_Higijenicara) REFERENCES Higijenicar(JMBG)
+);
+
+
+
+
+

@@ -1,0 +1,184 @@
+ -- Kreiranje tabele za bolnicu
+CREATE TABLE Bolnica (
+    Naziv VARCHAR(100) PRIMARY KEY
+);
+
+-- Kreiranje tabele za osoblje
+CREATE TABLE Osoblje (
+    JMBG CHAR(13) PRIMARY KEY,
+    Ime VARCHAR(50),
+    Prezime VARCHAR(50),
+    NazivBolnice VARCHAR(100) REFERENCES Bolnica(Naziv)
+);
+
+-- Kreiranje tabele za medicinsko osoblje
+CREATE TABLE MedicinskoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Osoblje(JMBG),
+    GodineRadnogStaza INT
+);
+
+-- Tabele za specifične tipove lekara
+CREATE TABLE LekarOpstePrakse (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES MedicinskoOsoblje(JMBG),
+    BrojOrdinacije INT
+);
+
+CREATE TABLE LekarSpecijalista (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES MedicinskoOsoblje(JMBG),
+    Specijalnost VARCHAR(100)
+);
+
+CREATE TABLE Stomatolog (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES MedicinskoOsoblje(JMBG),
+    ID_Smene INT REFERENCES Smena(ID)
+);
+
+-- Tabela za nemedicinsko osoblje
+CREATE TABLE NemedicinskoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Osoblje(JMBG)
+);
+
+-- Tabela za tehničko osoblje
+CREATE TABLE TehnickoOsoblje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES NemedicinskoOsoblje(JMBG),
+    Struka VARCHAR(50)
+);
+
+-- Tabela za higijeničare
+CREATE TABLE Higijenicar (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES NemedicinskoOsoblje(JMBG),
+    SifraOdeljenja VARCHAR(10)
+);
+
+-- Tabela za smene
+CREATE TABLE Smena (
+    ID INT PRIMARY KEY,
+    TipSmene VARCHAR(50)
+);
+
+-- Tabela za odeljenje
+CREATE TABLE Odeljenje (
+    Sifra VARCHAR(10) PRIMARY KEY,
+    Tip VARCHAR(50),
+    DatumIzgradnje DATE,
+    JMBG_Higijenicara CHAR(13) REFERENCES Higijenicar(JMBG),
+    JMBG_LekaraSpecijaliste CHAR(13) REFERENCES LekarSpecijalista(JMBG),
+    Naziv_Bolnice VARCHAR(100) REFERENCES Bolnica(Naziv)
+);
+
+-- Tabela za pacijente
+CREATE TABLE Pacijenti (
+    JMBG CHAR(13) PRIMARY KEY,
+    Ime VARCHAR(50),
+    Prezime VARCHAR(50),
+    NazivBolnice VARCHAR(100) REFERENCES Bolnica(Naziv),
+    JMBG_LekaraOpstePrakse CHAR(13) REFERENCES LekarOpstePrakse(JMBG)
+);
+
+-- Tabela za pacijente stacionar
+CREATE TABLE PacijentStacionar (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Pacijenti(JMBG),
+    DatumPrijema DATE,
+    DatumOtpusta DATE,
+    SifraOdeljenja VARCHAR(10) REFERENCES Odeljenje(Sifra),
+    JMBG_LekaraSpecijaliste CHAR(13) REFERENCES LekarSpecijalista(JMBG)
+);
+
+-- Tabela za pacijente ambulanta
+CREATE TABLE PacijentAmbulanta (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES Pacijenti(JMBG),
+    Adresa VARCHAR(100),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG)
+);
+
+-- Tabela za intervencije
+CREATE TABLE Intervencija (
+    ID INT PRIMARY KEY,
+    Datum DATE,
+    VrstaIntervencije VARCHAR(100),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG)
+);
+
+-- Tabela za tehničko održavanje
+CREATE TABLE TehnickoOdrzavanje (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES TehnickoOsoblje(JMBG)
+);
+
+-- Tabela za tehničke radnike
+CREATE TABLE TehnickiRadnici (
+    JMBG CHAR(13) PRIMARY KEY REFERENCES TehnickoOsoblje(JMBG)
+);
+
+-- Tabela za odnose "Održavaju" (povezuje odeljenja i higijeničare)
+CREATE TABLE Odrzavaju (
+    SifraOdeljenja VARCHAR(10) REFERENCES Odeljenje(Sifra),
+    JMBG_Higijenicara CHAR(13) REFERENCES Higijenicar(JMBG),
+    PRIMARY KEY (SifraOdeljenja, JMBG_Higijenicara)
+);
+
+-- Tabela za odnose "Leči" (povezuje pacijente i stomatologe)
+CREATE TABLE Leci (
+    JMBG_Pacijenta CHAR(13) REFERENCES Pacijenti(JMBG),
+    JMBG_Stomatologa CHAR(13) REFERENCES Stomatolog(JMBG),
+    PRIMARY KEY (JMBG_Pacijenta, JMBG_Stomatologa)
+);
+
+-- Tabela za stomatološke stolice (dodavanje atributa koji nedostaju)
+CREATE TABLE StomatoloskaStolica (
+    ID INT PRIMARY KEY,
+    DatumProizvodnje DATE,
+    Proizvodjac VARCHAR(100),
+    JMBG_Odrzavaoca CHAR(13) REFERENCES TehnickoOdrzavanje(JMBG),
+    JMBG_Radnika CHAR(13) REFERENCES TehnickiRadnici(JMBG)
+);
+
+
+----------------------------------------------------------------
+
+CREATE SEQUENCE "INTERVENCIJA_ID_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 81 CACHE 20 ORDER  NOCYCLE ; 
+
+
+CREATE SEQUENCE "SMENA_ID_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 21 CACHE 20 ORDER  NOCYCLE ; 
+
+CREATE SEQUENCE "STOMATOLOSKE_STOLICE_ID_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 21 CACHE 20 ORDER  NOCYCLE ; 
+
+CREATE SEQUENCE "ODELJENJE_SIFRA_SEQ" MINVALUE 1 MAXVALUE 9999999999999999999999999999 INCREMENT BY 1 START WITH 21 CACHE 20 ORDER  NOCYCLE ; 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,352 @@
+---Bolnica---
+
+INSERT INTO Bolnica (Naziv) VALUES ('Health Clinic');
+
+--- OSOBLJE ---
+
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000001', 'Mila', 'Milanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000002', 'Jovan', 'Jovanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000003', 'Ana', 'Anić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000004', 'Marko', 'Marković', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000005', 'Jelena', 'Jelenić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000006', 'Stefan', 'Stefanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000007', 'Marta', 'Martinović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000008', 'Nikola', 'Nikolić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000009', 'Ivana', 'Ivanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000010', 'Petar', 'Petrović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000011', 'Sara', 'Sarić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000012', 'Luka', 'Lukić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000013', 'Jovana', 'Jovanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000014', 'Milan', 'Milanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000015', 'Tijana', 'Tijanić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000016', 'Stefana', 'Stefanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000017', 'Filip', 'Filipović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000018', 'Mina', 'Minić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000019', 'Nemanja', 'Nemanjić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000020', 'Elena', 'Elenić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000021', 'Dusan', 'Dusanić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000022', 'Ivana', 'Ivanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000023', 'Vladimir', 'Vladimirović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000024', 'Teodora', 'Teodorović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000025', 'Miloš', 'Milošević', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000026', 'Jovana', 'Jović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000027', 'Stefan', 'Stefanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000028', 'Aleksandra', 'Aleksandrović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000029', 'Lazar', 'Lazarević', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000030', 'Marija', 'Marić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000031', 'Vuk', 'Vukić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000032', 'Jelena', 'Jovanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000033', 'Nikola', 'Nikolić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000034', 'Milica', 'Milić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000035', 'Stefan', 'Stefanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000036', 'Ana', 'Anić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000037', 'Filip', 'Filipović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000038', 'Ivana', 'Ivanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000039', 'Jovan', 'Jovanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000040', 'Marta', 'Martinović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000041', 'Nemanja', 'Nikolić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000042', 'Sara', 'Sarić', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000043', 'Vladimir', 'Vladimirović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000044', 'Milan', 'Milanović', 'Health Clinic');
+INSERT INTO Osoblje (JMBG, Ime, Prezime, NazivBolnice) VALUES ('0000000000045', 'Danilo', 'Andjusić', 'Health Clinic');
+
+--- MEDICINSKO OSOBLJE ---
+
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000001', 10);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000002', 8);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000003', 15);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000004', 13);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000005', 13);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000006', 18);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000007', 22);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000008', 4);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('0000000000009', 9);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000010', 10);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000011', 11);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000012', 12);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000013', 20);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000014', 9);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000015', 15);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000016', 18);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000017', 9);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000018', 12);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000019', 19);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000020', 3);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000021', 7);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000022', 5);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000023', 17);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000024', 13);
+INSERT INTO MedicinskoOsoblje (JMBG, GodineRadnogStaza) VALUES ('00000000000025', 11);
+
+
+--- NEMEDICINSKO OSOBLJE---
+
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000026');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000027');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000028');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000029');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000030');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000031');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000032');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000033');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000034');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000035');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000036');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000037');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000038');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000039');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000040');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000041');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000042');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000043');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000044');
+INSERT INTO NemedicinskoOsoblje (JMBG) VALUES ('0000000000045');
+
+
+--- LEKAR OPSTE PRAKSE ---
+
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000001', 101);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000002', 102);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000003', 103);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000004', 104);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000005', 105);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000006', 106);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000007', 107);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000008', 108);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000009', 109);
+INSERT INTO LekarOpstePrakse (JMBG, BrojOrdinacije) VALUES ('0000000000010', 110);
+
+
+--- SMENE ---
+
+INSERT INTO Smena (ID, TipSmene) VALUES (1, 'Prepodne');
+INSERT INTO Smena (ID, TipSmene) VALUES (2, 'Popodne');
+
+
+--- STOMATOLOZI ---
+
+
+
+INSERT INTO Stomatolog (JMBG, ID_Smene) VALUES ('0000000000011', 1);
+INSERT INTO Stomatolog (JMBG, ID_Smene) VALUES ('0000000000012', 2);
+INSERT INTO Stomatolog (JMBG, ID_Smene) VALUES ('0000000000013', 1);
+INSERT INTO Stomatolog (JMBG, ID_Smene) VALUES ('0000000000014', 1);
+INSERT INTO Stomatolog (JMBG, ID_Smene) VALUES ('0000000000015', 2);
+
+
+--- SPECIJALISTI ---
+
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000016', 'Kardiolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000017', 'Dermatolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000018', 'Endokrinolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000019', 'Gastroenterolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000020', 'Neurolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000021', 'Ortoped');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000022', 'Pedijatar');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000023', 'Pulmolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000024', 'Reumatolog');
+INSERT INTO LekarSpecijalista (JMBG, Specijalnost) VALUES ('0000000000025', 'Urolog');
+
+
+
+--- Higijenicari ---
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000033');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000034');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000035');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000036');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000037');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000038');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000039');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000040');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000041');
+INSERT INTO Higijenicar (JMBG) VALUES ('0000000000042');
+
+
+
+--- Tehnicko osoblje ---
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000026', 'Mehaničar');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000027', 'IT Tehničar');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000028', 'Održavanje zgrada');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000029', 'Vodoinstalater');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000030', 'Serviser medicinske opreme');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000031', 'Baštovan');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000032', 'Održavanje čistoće');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000043', 'IT Tehničar');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000044', 'Električar');
+INSERT INTO TehnickoOsoblje (JMBG, Struka) VALUES ('0000000000045', 'Vodoinstalater');
+
+
+--- Tehnicko odrzavanje ---
+INSERT INTO TehnickoOdrzavanje (JMBG) VALUES ('0000000000026');
+INSERT INTO TehnickoOdrzavanje (JMBG) VALUES ('0000000000027');
+INSERT INTO TehnickoOdrzavanje (JMBG) VALUES ('0000000000028');
+INSERT INTO TehnickoOdrzavanje (JMBG) VALUES ('0000000000029');
+INSERT INTO TehnickoOdrzavanje (JMBG) VALUES ('0000000000030');
+
+
+--- Tehnicki radnici ---
+INSERT INTO TehnickiRadnici (JMBG) VALUES ('0000000000031');
+INSERT INTO TehnickiRadnici (JMBG) VALUES ('0000000000032');
+INSERT INTO TehnickiRadnici (JMBG) VALUES ('0000000000043');
+INSERT INTO TehnickiRadnici (JMBG) VALUES ('0000000000044');
+INSERT INTO TehnickiRadnici (JMBG) VALUES ('0000000000045');
+
+
+--- Odeljenja ---
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('011', 'Opšta medicina', DATE '1998-01-01', '0000000000033', '0000000000016', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('012', 'Pedijatrija', DATE '1999-02-15', '0000000000034', '0000000000017', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('013', 'Kardiologija', DATE '2001-03-21', '0000000000035', '0000000000018', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('014', 'Dermatologija', DATE '2003-04-11', '0000000000036', '0000000000019', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('015', 'Neurologija', DATE '2004-05-03', '0000000000037', '0000000000020', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('016', 'Urgentni centar', DATE '2005-06-30', '0000000000038', '0000000000021', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('017', 'Ortopedija', DATE '2006-07-17', '0000000000039', '0000000000022', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('018', 'Endokrinologija', DATE '2007-08-05', '0000000000040', '0000000000023', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('019', 'Ginekologija', DATE '2008-09-20', '0000000000041', '0000000000024', 'Health Clinic');
+INSERT INTO Odeljenje (Sifra, Tip, DatumIzgradnje, JMBG_Higijenicara, JMBG_LekaraSpecijaliste, Naziv_Bolnice) VALUES ('020', 'Oftalmologija', DATE '2009-10-15', '0000000000042', '0000000000025', 'Health Clinic');
+
+
+--- Intervencije ---
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (1, DATE '2023-04-01', 'Uklanjanje karijesa', '0000000000011');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (2, DATE '2023-04-02', 'Zamena plombe', '0000000000012');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (3, DATE '2023-04-03', 'Kanalno lečenje', '0000000000013');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (4, DATE '2023-04-04', 'Vađenje zuba', '0000000000014');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (5, DATE '2023-04-05', 'Čišćenje kamenca', '0000000000015');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (6, DATE '2023-04-06', 'Beljenje zuba', '0000000000011');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (7, DATE '2023-04-07', 'Ortodontske usluge', '0000000000012');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (8, DATE '2023-04-08', 'Protetski radovi', '0000000000013');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (9, DATE '2023-04-09', 'Hirurške intervencije', '0000000000014');
+INSERT INTO Intervencija (ID, Datum, VrstaIntervencije, JMBG_Stomatologa) VALUES (10, DATE '2023-04-10', 'Konsultacije', '0000000000015');
+
+
+--- Pacijenti ---
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000001', 'Dragan', 'Dragić', 'Health Clinic', '0000000000001');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000002', 'Milica', 'Milosavljević', 'Health Clinic', '0000000000001');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000003', 'Nikola', 'Nikolić', 'Health Clinic', '0000000000002');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000004', 'Jelena', 'Jovanović', 'Health Clinic', '0000000000002');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000005', 'Marko', 'Marković', 'Health Clinic', '0000000000003');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000006', 'Ana', 'Anđelković', 'Health Clinic', '0000000000003');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000007', 'Vladimir', 'Vučković', 'Health Clinic', '0000000000004');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000008', 'Tamara', 'Tomić', 'Health Clinic', '0000000000004');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000009', 'Petra', 'Petrović', 'Health Clinic', '0000000000005');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000010', 'Davor', 'Dabić', 'Health Clinic', '0000000000005');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000011', 'Sofija', 'Savić', 'Health Clinic', '0000000000006');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000012', 'Oliver', 'Obradović', 'Health Clinic', '0000000000006');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000013', 'Nina', 'Nikolić', 'Health Clinic', '0000000000007');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000014', 'Lazar', 'Lazić', 'Health Clinic', '0000000000007');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000015', 'Tijana', 'Todorović', 'Health Clinic', '0000000000008');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000016', 'Miloš', 'Milošević', 'Health Clinic', '0000000000008');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000017', 'Ivana', 'Ilić', 'Health Clinic', '0000000000009');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000018', 'Stefan', 'Stojanović', 'Health Clinic', '0000000000009');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000019', 'Marija', 'Marković', 'Health Clinic', '0000000000010');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000020', 'Bogdan', 'Bogić', 'Health Clinic', '0000000000010');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000021', 'Lara', 'Lukić', 'Health Clinic', '0000000000001');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000022', 'Dusan', 'Dumić', 'Health Clinic', '0000000000001');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000023', 'Nevena', 'Nikolov', 'Health Clinic', '0000000000002');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000024', 'Jasmina', 'Jović', 'Health Clinic', '0000000000002');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000025', 'Boris', 'Borić', 'Health Clinic', '0000000000003');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000026', 'Katarina', 'Kovač', 'Health Clinic', '0000000000003');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000027', 'Vojin', 'Vojić', 'Health Clinic', '0000000000004');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000028', 'Sanja', 'Savić', 'Health Clinic', '0000000000004');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000029', 'Goran', 'Gavrilović', 'Health Clinic', '0000000000005');
+INSERT INTO Pacijenti (JMBG, Ime, Prezime, NazivBolnice, JMBG_LekaraOpstePrakse) VALUES ('9000000000030', 'Zorica', 'Zorić', 'Health Clinic', '0000000000005');
+
+
+
+--- PacijentStacionar ---
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000001', DATE '2023-04-01', DATE '2023-04-10', '011', '0000000000016');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000002', DATE '2023-04-02', DATE '2023-04-12', '012', '0000000000017');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000003', DATE '2023-04-03', DATE '2023-04-13', '013', '0000000000018');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000004', DATE '2023-04-04', DATE '2023-04-14', '014', '0000000000019');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000005', DATE '2023-04-05', DATE '2023-04-15', '015', '0000000000020');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000006', DATE '2023-04-06', DATE '2023-04-16', '016', '0000000000021');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000007', DATE '2023-04-07', DATE '2023-04-17', '017', '0000000000022');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000008', DATE '2023-04-08', DATE '2023-04-18', '018', '0000000000023');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000009', DATE '2023-04-09', DATE '2023-04-19', '019', '0000000000024');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000010', DATE '2023-04-10', DATE '2023-04-20', '020', '0000000000025');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000011', DATE '2023-04-11', DATE '2023-04-21', '011', '0000000000016');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000012', DATE '2023-04-12', DATE '2023-04-22', '012', '0000000000017');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000013', DATE '2023-04-13', DATE '2023-04-23', '013', '0000000000018');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000014', DATE '2023-04-14', DATE '2023-04-24', '014', '0000000000019');
+INSERT INTO PacijentStacionar (JMBG, DatumPrijema, DatumOtpusta, SifraOdeljenja, JMBG_LekaraSpecijaliste) VALUES ('9000000000015', DATE '2023-04-15', DATE '2023-04-25', '015', '0000000000020');
+
+
+--- PacijentAmbulanta ---
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000016', 'Adresa 16', '0000000000011');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000017', 'Adresa 17', '0000000000012');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000018', 'Adresa 18', '0000000000013');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000019', 'Adresa 19', '0000000000014');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000020', 'Adresa 20', '0000000000015');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000021', 'Adresa 21', '0000000000011');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000022', 'Adresa 22', '0000000000012');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000023', 'Adresa 23', '0000000000013');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000024', 'Adresa 24', '0000000000014');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000025', 'Adresa 25', '0000000000015');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000026', 'Adresa 26', '0000000000011');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000027', 'Adresa 27', '0000000000012');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000028', 'Adresa 28', '0000000000013');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000029', 'Adresa 29', '0000000000014');
+INSERT INTO PacijentAmbulanta (JMBG, Adresa, JMBG_Stomatologa) VALUES ('9000000000030', 'Adresa 30', '0000000000015');
+
+
+
+--- Odrzavaju ---
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('011', '0000000000033');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('012', '0000000000034');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('013', '0000000000035');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('014', '0000000000036');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('015', '0000000000037');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('016', '0000000000038');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('017', '0000000000039');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('018', '0000000000040');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('019', '0000000000041');
+INSERT INTO Odrzavaju (SifraOdeljenja, JMBG_Higijenicara) VALUES ('020', '0000000000042');
+
+
+
+--- Leci ---
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000016', '0000000000011');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000017', '0000000000012');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000018', '0000000000013');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000019', '0000000000014');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000020', '0000000000015');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000021', '0000000000011');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000022', '0000000000012');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000023', '0000000000013');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000024', '0000000000014');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000025', '0000000000015');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000026', '0000000000011');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000027', '0000000000012');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000028', '0000000000013');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000029', '0000000000014');
+INSERT INTO Leci (JMBG_Pacijenta, JMBG_Stomatologa) VALUES ('9000000000030', '0000000000015');
+
+
+--- Stomatoloske stolice ---
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (1, DATE '2010-03-15', 'DentalCo', '0000000000026', '0000000000031');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (2, DATE '2010-04-15', 'DentalMax', '0000000000027', '0000000000032');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (3, DATE '2011-05-20', 'OralHealth', '0000000000028', '0000000000043');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (4, DATE '2011-06-25', 'DentaTech', '0000000000029', '0000000000044');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (5, DATE '2012-07-30', 'SmileEquip', '0000000000030', '0000000000045');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (6, DATE '2012-08-15', 'DentalCo', '0000000000026', '0000000000031');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (7, DATE '2013-09-10', 'DentalMax', '0000000000027', '0000000000032');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (8, DATE '2013-10-05', 'OralHealth', '0000000000028', '0000000000043');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (9, DATE '2014-11-01', 'DentaTech', '0000000000029', '0000000000044');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (10, DATE '2014-12-20', 'SmileEquip', '0000000000030', '0000000000045');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (11, DATE '2015-01-15', 'DentalCo', '0000000000026', '0000000000031');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (12, DATE '2015-02-10', 'DentalMax', '0000000000027', '0000000000032');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (13, DATE '2015-03-05', 'OralHealth', '0000000000028', '0000000000043');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (14, DATE '2015-04-22', 'DentaTech', '0000000000029', '0000000000044');
+INSERT INTO StomatoloskaStolica (ID, DatumProizvodnje, Proizvodjac, JMBG_Odrzavaoca, JMBG_Radnika) VALUES (15, DATE '2015-05-30', 'SmileEquip', '0000000000030', '0000000000045');
+
+
+--- Atributi u okviru higijenicara ---
+UPDATE Higijenicar SET SifraOdeljenja = '011' WHERE JMBG = '0000000000033';
+UPDATE Higijenicar SET SifraOdeljenja = '012' WHERE JMBG = '0000000000034';
+UPDATE Higijenicar SET SifraOdeljenja = '013' WHERE JMBG = '0000000000035';
+UPDATE Higijenicar SET SifraOdeljenja = '014' WHERE JMBG = '0000000000036';
+UPDATE Higijenicar SET SifraOdeljenja = '015' WHERE JMBG = '0000000000037';
+UPDATE Higijenicar SET SifraOdeljenja = '016' WHERE JMBG = '0000000000038';
+UPDATE Higijenicar SET SifraOdeljenja = '017' WHERE JMBG = '0000000000039';
+UPDATE Higijenicar SET SifraOdeljenja = '018' WHERE JMBG = '0000000000040';
+UPDATE Higijenicar SET SifraOdeljenja = '019' WHERE JMBG = '0000000000041';
+UPDATE Higijenicar SET SifraOdeljenja = '020' WHERE JMBG = '0000000000042';

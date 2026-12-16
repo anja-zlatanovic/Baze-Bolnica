@@ -1,0 +1,17 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+
+
+POST https://localhost:7236/Intervencija/DodajIntervenciju
+Content-Type: application/json
+Accept: */*
+
+{
+  "id": 78,
+  "datumIntervencije": "2024-08-21T09:02:10.280Z",
+  "vrstaIntervencije": "Popravka zuba",
+  "jmbgStomatologa": "0000000000004"
+}
+
+###
+
+GET https://localhost:7236/Intervencija/VratiIntervenciju/78

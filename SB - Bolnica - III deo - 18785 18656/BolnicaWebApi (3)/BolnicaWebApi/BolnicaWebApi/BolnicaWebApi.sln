@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34309.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BolnicaWebApi", "BolnicaWebApi\BolnicaWebApi.csproj", "{E04F55F0-C4E3-46CD-A646-0B05CDEFCF6B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataBaseAccess", "DataBaseAccess\DataBaseAccess.csproj", "{EA1B04D6-D613-4435-A445-FBB74C35E1DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E04F55F0-C4E3-46CD-A646-0B05CDEFCF6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E04F55F0-C4E3-46CD-A646-0B05CDEFCF6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E04F55F0-C4E3-46CD-A646-0B05CDEFCF6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E04F55F0-C4E3-46CD-A646-0B05CDEFCF6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA1B04D6-D613-4435-A445-FBB74C35E1DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA1B04D6-D613-4435-A445-FBB74C35E1DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA1B04D6-D613-4435-A445-FBB74C35E1DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA1B04D6-D613-4435-A445-FBB74C35E1DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E48A34E-9B22-4D21-8459-943BD31E198B}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,12 @@
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\bin\Debug\net8.0\DataBaseAccess.deps.json
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\bin\Debug\net8.0\DataBaseAccess.dll
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\bin\Debug\net8.0\DataBaseAccess.pdb
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.csproj.AssemblyReference.cache
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.AssemblyInfoInputs.cache
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.AssemblyInfo.cs
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.csproj.CoreCompileInputs.cache
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.dll
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\refint\DataBaseAccess.dll
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\DataBaseAccess.pdb
+D:\Faks\Baze-projekat\SB - Bolnica - III deo - 18785 18656\BolnicaWebApi (3)\BolnicaWebApi\BolnicaWebApi\DataBaseAccess\obj\Debug\net8.0\ref\DataBaseAccess.dll
